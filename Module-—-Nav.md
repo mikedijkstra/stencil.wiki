@@ -22,6 +22,8 @@
 ```
 
 ```scss
+$nav-height: 60px;
+
 .nav-overlay {
   bottom: 0;
   left: 0;
