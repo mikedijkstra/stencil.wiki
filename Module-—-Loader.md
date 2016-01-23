@@ -1,5 +1,5 @@
 ```html
-<div class="s-loader u-overlay" data-loader></div>
+<div class="loader overlay" data-loader></div>
 ```
 
 ```scss
