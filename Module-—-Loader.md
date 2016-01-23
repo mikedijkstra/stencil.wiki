@@ -3,7 +3,7 @@
 ```
 
 ```scss
-.s-loader {
+.loader {
   @include background-image('loader.gif');
   background-size: 50px auto;
   background-color: white;
@@ -16,19 +16,23 @@
   window.Stencil = window.Stencil || {};
   Stencil.Loader = {
     settings: {
-      loaderAttribute: 'data-loader'
+      loaderAttribute: 'data-loader',
+      delay: 0
     },
 
     init: function(options) {
-      var that = this;
-      that.settings = $.extend(that.settings, options);
+      var self = this;
+      self.settings = $.extend(self.settings, options);
       $('body').addClass('modal-open');
       return $(window).load(function() {
-        $("[" + that.settings.loaderAttribute + "]").addClass('hidden');
-        return $('body').removeClass('modal-open');
+        setTimeout(function() {
+          $("[" + self.settings.loaderAttribute + "]").addClass('hidden');
+          return $('body').removeClass('modal-open');
+        }, self.settings.loaderAttribute);
       });
     }
   };
+
   Stencil.Loader.init();
 }(window.jQuery);
 ```
