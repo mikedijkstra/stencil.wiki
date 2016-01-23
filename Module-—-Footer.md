@@ -1,0 +1,29 @@
+```scss
+$footer-height: 40px;
+
+.wrapper {
+  min-height: 100%;
+  margin-bottom: -$footer-height;
+}
+
+.wrapper:after {
+  content: "";
+  display: block;
+}
+
+.footer,
+.wrapper:after {
+  height: $footer-height;
+  width: 100%;
+}
+
+.footer {
+  background: $color-black;
+  color: $color-white;
+  height: $footer-height;
+  line-height: $footer-height;
+  position: relative;
+  text-align: center;
+  z-index: 0;
+}
+```
