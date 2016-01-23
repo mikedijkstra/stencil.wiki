@@ -1,3 +1,26 @@
+```html
+<div class="nav-overlay collapse" id="nav-overlay" data-toggle="collapse" data-target="#nav-menu, #nav-overlay"></div>
+<div class="nav" id="nav">
+  <div class="nav-brand">
+    <a href="/" itemprop="url" class="nav-logo">
+      <img src="logo.png" alt="CompanyName" itemprop="logo">
+    </a>
+  </div>
+
+  <div class="nav-menu-toggle">
+    <a href="#" class="nav-menu-toggle-control" data-toggle="collapse" data-target="#nav-menu, #nav-overlay">Menu</a>
+  </div>
+
+  <div class="nav-menu collapse" id="nav-menu">
+    <ul class="nav-menu-items">
+      <li class="nav-menu-item"><a href="/page.html">Page</a></li>
+      <li class="nav-menu-item"><a href="#">Link</a></li>
+      <li class="nav-menu-item nav-menu-item-right"><a href="#">Link</a></li>
+    </ul>
+  </div>
+</div>
+```
+
 ```scss
 .nav-overlay {
   bottom: 0;
